@@ -6,7 +6,7 @@ app = Flask(__name__)
 def index():
     return "DevOps Demo"
 
-@app.get("/health-broken")
+@app.get("/health")
 def health():
     return {"status": "ok"}
 
