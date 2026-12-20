@@ -30,7 +30,7 @@ pipeline {
     }
     stage('Smoke Test') {
       steps {
-        sh('curl -fsS --retry 9 --retry-connrefused ' +
+        sh('curl -fsS --retry 9 --retry-delay 2 --retry-all-errors --retry-connrefused ' +
            'http://localhost:5000/health')
       }
     }
